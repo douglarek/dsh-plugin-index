@@ -42,6 +42,16 @@
       },
       "versions": [
         {
+          "version": "0.4.0",
+          "publishTimestamp": 1796044169,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/douglarek/dsh-cpa-search-provider",
+            "commit": "e5579dff80671548f4e670cf79d274e51f20a8e2"
+          },
+          "engines": {}
+        },
+        {
           "version": "0.3.1",
           "publishTimestamp": 1796035570,
           "source": {
