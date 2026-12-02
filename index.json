@@ -21,8 +21,8 @@
         "zh": "CPA 搜索提供方"
       },
       "description": {
-        "en": "CPA Responses web search and fetch provider with direct HTTP fetch and model-mediated fallback.",
-        "zh": "基于 CPA Responses 的网页搜索与抓取提供方，支持直接 HTTP 抓取和模型代读回退。"
+        "en": "CPA Responses web search and fetch provider that returns fetched pages as Markdown, with same-site redirects, size budgets, artifact spill, and a TTL cache.",
+        "zh": "基于 CPA Responses 的网页搜索与抓取提供方，抓取结果转为 Markdown，支持同站重定向、大小预算、落盘与 TTL 缓存。"
       },
       "icon": "https://raw.githubusercontent.com/douglarek/dsh-cpa-search-provider/0f207ca99657f55dd0ed15b65f5d4929f478d490/icon.svg",
       "author": "douglarek",
@@ -41,6 +41,16 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.4.2",
+          "publishTimestamp": 1796190818,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/douglarek/dsh-cpa-search-provider",
+            "commit": "83b78e6eaba51d7ad4d114ea26bb8bc37f0a3065"
+          },
+          "engines": {}
+        },
         {
           "version": "0.4.1",
           "publishTimestamp": 1796044483,
